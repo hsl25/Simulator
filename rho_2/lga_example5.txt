@@ -1,0 +1,3 @@
+x = ABC' + AB + B'C
+y = DB' + AD'C + AC + B
+z = BA'D + ABCD

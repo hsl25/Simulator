@@ -1,0 +1,2 @@
+x = AD'BC + ABD + BC
+y = BA'D + DB

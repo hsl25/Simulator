@@ -1,0 +1,5 @@
+x = ABC' + ABCD 
+y = B'D'A + CA'D
+
+
+
